@@ -24,21 +24,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout base branch (post-merge)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event.pull_request.base.ref }}
           fetch-depth: 0
           persist-credentials: true
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.14"
 
       - name: Install RenderCV
         run: |
           python -m pip install --upgrade pip
-          python -m pip install "rendercv[full]==2.6"
+          python -m pip install "rendercv[full]==2.8"
 
       - name: Render CV PDF (and copy to tracked path)
         run: |
@@ -94,7 +94,7 @@ jobs:
 
       - name: Upload CV PDF (artifact)
         if: steps.commit.outputs.changed == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rendered-cv-pdf-merged-pr-${{ github.event.pull_request.number }}
           path: |
@@ -102,7 +102,7 @@ jobs:
 
       - name: Comment on PR with merge update result
         if: always()
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         env:
           RENDERCV_CHANGED: ${{ steps.commit.outputs.changed }}
           RENDERCV_COMMIT_SHA: ${{ steps.commit.outputs.commit_sha }}
