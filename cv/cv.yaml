@@ -37,7 +37,7 @@ cv:
           - 'Linked four log messages per job to track its schedule, run time and result, and charted overlaps and errors to spot busy periods and slow jobs.'
           - 'Created and updated AE jobs and workflows from team requests, and scheduled SAP background jobs through AE, testing them before they went live.'
           - 'Investigated failed and stuck jobs, tracing the cause or restarting them.'
-          - 'Built automation tools with Microsoft technologies, and wrote guides and reports for the team.'
+          - 'Built automation tools with Power Automate, and wrote guides and reports for the team.'
 
     education:
       - institution: Asia Pacific University (APU)
