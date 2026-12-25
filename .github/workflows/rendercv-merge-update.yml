@@ -2,8 +2,9 @@ name: RenderCV (Update CV PDF on Merge)
 
 on:
   # Update the tracked CV PDF only after a PR is merged into the base branch.
-  # Use pull_request_target so the workflow has permission to push commits to the base branch.
-  pull_request_target:
+  # Use pull_request: GitHub blocks pull_request_target on public repositories by default.
+  # The write permissions below apply to PRs from branches in this repo, not from forks.
+  pull_request:
     types: [closed]
     branches: [main, master]
 
