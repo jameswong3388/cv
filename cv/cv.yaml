@@ -33,10 +33,11 @@ cv:
         start_date: 2024-08
         end_date: 2024-11
         highlights:
-          - 'Built a Python log analyzer for Automic Automation Engine that turned eight days of raw logs into one table of 370,000+ SAP job runs, in under a minute.'
-          - 'Linked four separate log messages per job to show when each was due, started and ended, and whether it succeeded.'
-          - 'Added live processing of new log files as they arrived, and charts of overlapping jobs, run times and errors to spot busy periods and slow jobs.'
-          - 'Built internal automation tools using Microsoft technologies to enhance productivity and streamline workflows.'
+          - 'Built a Python log analyzer for Automic Automation Engine (AE) that turned eight days of raw logs into one table of 370,000+ SAP job runs, in under a minute.'
+          - 'Linked four log messages per job to track its schedule, run time and result, and charted overlaps and errors to spot busy periods and slow jobs.'
+          - 'Created and updated AE jobs and workflows from team requests, and scheduled SAP background jobs through AE, testing them before they went live.'
+          - 'Investigated failed and stuck jobs, tracing the cause or restarting them.'
+          - 'Built automation tools with Microsoft technologies, and wrote guides and reports for the team.'
 
     education:
       - institution: Asia Pacific University (APU)
